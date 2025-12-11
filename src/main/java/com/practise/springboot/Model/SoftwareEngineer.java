@@ -16,17 +16,11 @@ public class SoftwareEngineer {
     private String name;
     private String techstack;
 
-    public SoftwareEngineer(Integer id, String name, String techstack) {
-        this.id = id;
-        this.name = name;
-        this.techstack = techstack;
-    }
-
     public SoftwareEngineer() {
     }
 
     public Integer getId() {
-        return id;
+        return this.id;
     }
 
     public void setId(Integer id) {
